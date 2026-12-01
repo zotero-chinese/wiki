@@ -72,9 +72,10 @@ plugin: windingwind/zotero-pdf-translate
 
 ## 4. 接口密钥查询
 
-打开 [https://fanyi-api.baidu.com/api/trans/product/desktop](https://fanyi-api.baidu.com/api/trans/product/desktop)，可以在最下面看到配置使用的 APP ID 和密钥。
+打开 [https://api.fanyi.baidu.com/manage/developer](https://api.fanyi.baidu.com/manage/developer)，可以在最上面的【申请信息】看到配置使用的 APP ID 和密钥。
 
 ![接口密钥查看页面](../../../assets/images/zotero-plugin-translate/baidu-16.png)
+
 
 垂直领域翻译还需要一个领域参数，具体领域信息如下：
 
