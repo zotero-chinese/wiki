@@ -34,7 +34,7 @@ CI 顺序：`lint:check` → `compress-images --check` → `docs:build`。husky 
 ## 内容结构
 
 - `user-guide/` 用户文档、`plugin-dev-guide/` 插件开发、`csl-dev-guide/` CSL 规范、`translator-dev-guide/` 转换器、`contributing/` 贡献指南。
-- 新增/删除页面后必须同步编辑 `.vitepress/sidebar.ts`（否则侧边栏不更新）。页面作者别名在 `.vitepress/contributors.ts` 中配置。
+- 新增/删除页面后必须同步编辑 `.vitepress/sidebar.ts`（否则侧边栏不更新）。页面作者别名在 [`zotero-chinese/community`](https://github.com/zotero-chinese/community) 仓库的 `src/contributors.ts` 中配置。
 - 文件名小写、多个单词用连字符 `-` 连接、用全称不用缩写。
 - FrontMatter 可选：`title`、`authors`、`date`。
 - 构建/部署流程见 `contributing/build.md`。
