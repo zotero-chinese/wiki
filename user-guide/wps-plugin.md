@@ -5,9 +5,10 @@ date: 2023-09-22 20:36:31
 
 # 在 WPS 中插入参考文献
 
-在 WPS 中使用插件参考文献，目前有两种方法：
+在 WPS 中使用插件参考文献，目前有三种方法：
 
 - 使用普通版本的 WPS，通过 Zotero WPSJS 项目完成参考文献插入 <Badge text="推荐" />
+- 使用普通版本的 WPS，通过 Zotero 安装 `wps-citation` 插件完成参考文献插入
 - 使用带有 VBA 的 WPS，运行为 Word 适配的加载项
 
 ## 通过 Zotero WPS JS 项目
@@ -27,6 +28,28 @@ Zotero WPSJS 项目是一个「WPS 文字」的加载项，该加载项利用 WP
 ### 使用
 
 WPS 插件的按钮与 Word 插件类似，具体的操作过程，请参考 [在 Word 中插入参考文献](./ms-word-plugin.md)。
+
+## `wps-citation` 插件安装
+
+[`wps-citation`](https://github.com/GenePad/wps-citation) 是一个「Zotero」的插件：安装后，它会为本机的 WPS 文字装好配套加载项——加载项经 WPS 官方的 JS 加载项通道，从 Zotero 获取引文信息并写入 WPS 文档。WPS 功能区会因此多出「`zotero citation in WPS`」选项卡，支持添加/编辑引文、添加/编辑参考文献列表、插入笔记与批注、文档首选项、刷新和取消引文链接，操作方式与 Zotero 的 Word 集成一致。
+
+项目以 MIT 协议开源于 [`GenePad/wps-citation`](https://github.com/GenePad/wps-citation)，支持 Zotero 7 及以上版本；个人版 WPS 即可使用，不需要 VBA，也不需要 WPS 会员。
+
+### 安装
+
+1. 安装插件，任选一种方式：
+   - 在 [Zotero 插件市场](https://zotero-chinese.com/user-guide/plugins/zotero-addons) 搜索「`wps-citation`」即可快速安装；
+   - 下载 `.xpi` 后手动安装：国内用户可从 [genepad.cn](https://genepad.cn/wps-citation) 下载，境内访问速度较优；也可从 [GitHub Releases](https://github.com/GenePad/wps-citation/releases) 下载。然后在 Zotero 中打开「工具 → 插件」，点右上角齿轮 → 「Install Plugin From File…」，选择下载好的 `.xpi` 安装。
+2. 完全退出 WPS（关闭所有 WPS 窗口）后重新打开。首次加载时 WPS 会询问「是否信任」，点「确定」即可。
+3. 之后打开任意文档，功能区就会出现「`zotero citation in WPS`」选项卡。
+
+### 使用
+
+安装与使用的完整图文教程见 [genepad.cn](https://genepad.cn/wps-citation)。选项卡中的按钮与 Word 插件类似，添加引文、生成参考文献列表等具体操作，请参考 [在 Word 中插入参考文献](./ms-word-plugin.md)。
+
+::: tip
+选项卡名为「`zotero citation in WPS`」而不是「Zotero」，是为了与 WPS 从 Word 启动目录兼容加载的英文「Zotero」选项卡区分。若 WPS 中出现多个 Zotero 选项卡，请参考下文「有多个 Zotero 选项卡」处理。
+:::
 
 ## 常见问题
 
