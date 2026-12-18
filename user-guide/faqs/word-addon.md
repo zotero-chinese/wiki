@@ -244,37 +244,67 @@ Zotero 官方样式对于中英文混排支持得十分差劲，尤其是在 `�
 
 :::
 
-### 为何期刊论文会有多余的「/OL」、引用日期、URL 和 DOI
+### 国标的半角/全角符号
 
-::: info 待办
+GB/T 7714 的符号应该使用半角还是全角？
 
-[为何期刊论文会有多余的「/OL」、引用日期、URL 和 DOI？](https://github.com/zotero-chinese/styles/wiki/FAQ#%E4%B8%BA%E4%BD%95%E6%9C%9F%E5%88%8A%E8%AE%BA%E6%96%87%E4%BC%9A%E6%9C%89%E5%A4%9A%E4%BD%99%E7%9A%84ol%E5%BC%95%E7%94%A8%E6%97%A5%E6%9C%9Furl-%E5%92%8C-doi)
+国标没有明确规定符号使用半角还是全角。从 GB/T 7714—2025 的排版效果来看，可以总结为：无论是中文还是西文文献，`.`、`[]`、`/`、`-` 使用半角，`DOI:` 中的冒号也使用半角，其余标点符号使用全角。这也是[中文 CSL 样式](https://zotero-chinese.com/styles/)仓库中国标的默认规则。
 
-:::
+国标起草人在《[对 GB/T 7714—2015 的标识符号问题咨询的答复](http://bjxb.cessp.org.cn/ch/reader/view_abstract.aspx?file_no=20240205&flag=1)》一文中指出：除「.」外，均借用了中文标点符号；「.」确实为英文的句号，其后需要加一个空格。
 
-### 为何学位论文类型显示 `[博士]` 而不是 `[博士学位论文]`
+不过在实践中，期刊和学校的参考文献符号主要有以下三种用法：
 
-::: info 待办
+1. 与国标一致，混用半角和全角符号。
+2. 统一使用半角符号。
+3. 中文文献使用全角符号（包括全角句点 `．` U+FF0E），西文文献使用半角符号。
 
-[为何学位论文类型显示「[博士]」而不是「[博士学位论文]」？](https://github.com/zotero-chinese/styles/wiki/FAQ#%E4%B8%BA%E4%BD%95%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87%E7%B1%BB%E5%9E%8B%E6%98%BE%E7%A4%BA%E5%8D%9A%E5%A3%AB%E8%80%8C%E4%B8%8D%E6%98%AF%E5%8D%9A%E5%A3%AB%E5%AD%A6%E4%BD%8D%E8%AE%BA%E6%96%87)
+建议参照期刊或学校的参考文献格式规范和示例，确认实际使用的标点符号。
 
-:::
+### 期刊文章中多余的 URL、DOI、`/OL`
 
-### 为何著者出版年制会显示多余的名，例如「Wang Y et al.」
+这是按照原版 GB/T 7714 的要求著录的。在该标准规定的著录项目中，获取和访问路径是电子资源必备，永久标识符是电子资源可选。电子资源既应著录文献类型标识，也应著录文献载体标识。其中联机网络（online）对应的载体类型标识代码是「OL」。
 
-::: info 待办
+<!-- autocorrect-disable -->
 
-[为何著者出版年制会显示多余的名，例如「Wang Y et al.」？](https://github.com/zotero-chinese/styles/wiki/FAQ#%E4%B8%BA%E4%BD%95%E8%91%97%E8%80%85%E5%87%BA%E7%89%88%E5%B9%B4%E5%88%B6%E4%BC%9A%E6%98%BE%E7%A4%BA%E5%A4%9A%E4%BD%99%E7%9A%84%E5%90%8D%E4%BE%8B%E5%A6%82wang-y-et-al)
+> [9] Myburg A A，Grattapaglia D，Tuskan G A，et al. The genome of Eucalyptus grandis[J/OL]. Nature，2014，510：356-362. <https://www.nature.com/articles/nature13308.pdf>. DOI:10.1038/nature13308.
+>
+> [10] Veen P H v d，Muller M，Vincken K L，et al. Longitudinal changes in brain volumes and cerebrovascular lesions on MRI in patients with manifest arterial disease：the SMART-MR study[J/OL]. J Neurol Sci，2014，337（1/2）：112-118. <https://pubmed.ncbi.nlm.nih.gov/24314719/>. DOI:10.1016/j.jns.2013.11.029.
 
-:::
+<!-- autocorrect-enable -->
 
-### 为何顺序编码制后会显示多余的 a, b
+如果你的修改版国标不著录这些项目，可以在 [中文 CSL 样式](https://zotero-chinese.com/styles/)中寻找名称带 `无URL` 的版本。这些样式仅对纯电子文献（如在线出版的期刊文章、网页、预印本）著录 URL、DOI 和 `/OL`。
 
-::: info 待办
+在线出版（网络首发）的期刊文章，按照国标的示例以及大多数期刊的习惯，视为纯电子文献，仍会著录 URL、DOI 和 `/OL` 等信息。
 
-同上
+<!-- autocorrect-disable -->
 
-:::
+> [4] 张群，程志宝，石志飞. 惯性增强动力吸振器-浮置板轨道低频减振性能研究[J/OL]. 铁道学报，2024-05-09. <https://kns.cnki.net/kcms/detail/11.2104.u.20240507.1737.002.html>.
+
+<!-- autocorrect-enable -->
+
+### 学位论文类型缺少「学位论文」
+
+为何学位论文类型著录「博士」而不是「博士学位论文」。
+
+这是因为你的文献数据中，`Type`（学位论文类型）字段只填写了「博士」。按照官方的 [Zotero 文献类型和字段](https://www.zotero.org/support/kb/item_types_and_fields#fields_for_reports_and_theses) 要求，学位论文的 `Type` 字段应包含完整的「学位论文」。
+
+<!-- markdownlint-disable MD044 -->
+
+> Type/Report Type
+>
+> The type of report (e.g., "Technical report", "CPTO Technical Brief") or thesis (e.g., "Doctoral dissertation", "Ph.D. thesis", "Master thesis"; the word 'thesis' or 'dissertation' should be included where applicable).
+
+<!-- markdownlint-enable MD044 -->
+
+早前的网页转换器抓取的学位论文类型为「博士」或「硕士」，缺少「学位论文」信息。目前这些转换器应该已经修复，建议更新转换器或者向其作者反馈问题。已有的条目如果缺失「学位论文」，可以使用 [Zotero Format Metadata](https://github.com/northword/zotero-format-metadata) 插件批量添加。
+
+### 著者出版年制中多余的名
+
+为何著者出版年制会显示多余的名，例如「Wang Y et al.」？
+
+部分体例在处理同姓不同名的作者时，要求额外添加名以消除歧义。例如，当仅写姓氏 `Doe` 无法区分作者时，可以添加各自的名字首字母，写作 `Doe J`、`Doe R`；如果首字母仍相同，还可以进一步展开为全名，如 `Doe Jane`、`Doe Jack`。
+
+GB/T 7714 规定：「倘若只标注责任者姓氏无法识别该人名时，可标注责任者姓名」。[APA: Citing Authors With the Same Surname](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/citing-authors-same-surname) 也有类似规定。
 
 ## 用户操作相关
 
