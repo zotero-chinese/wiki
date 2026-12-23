@@ -16,7 +16,9 @@ plugin: l0o0/jasminum
 
 ## 安装茉莉花
 
-在 [Zotero 插件商店](https://zotero-chinese.com/plugins/#search=Jasminum) 下载 `jasminum` ，插件安装见 [插件与功能扩展](./about-plugin.md) 。
+安装前请先核对 Zotero 版本。茉莉花 v1.1.48 最低需要 Zotero 9.0.3；AI 元数据识别和 AI 大纲识别需要 Zotero 10 或更高版本。
+
+可从 [作者的 GitHub 发布页](https://github.com/l0o0/jasminum/releases)或 [Zotero 中文社区插件商店](https://zotero-chinese.com/plugins/#plugin=l0o0%2Fjasminum)下载与 Zotero 版本兼容的 `.xpi` 文件。安装步骤参见[插件与功能扩展](./about-plugin.md)。
 
 ### 使用教程
 
